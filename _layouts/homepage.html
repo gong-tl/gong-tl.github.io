@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} · {{ site.affiliation }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/">
+<link rel="icon" href="{{ site.favicon }}">
+<link rel="stylesheet" href="./assets/css/home.css">
+<script defer src="./assets/js/home.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#about-me">Skip to content</a>
+<header><div class="wrap bar">
+<a href="#top" class="brand"><span>TG</span> {{ site.title }}</a>
+<nav aria-label="Main navigation">
+<a href="#about-me">About</a><a href="#research">Research</a><a href="#news">News</a><a href="#recruiting">Recruiting</a><a href="#publications">Publications</a><a href="#students">Students</a><a href="#services">Service</a>
+</nav>
+</div></header>
+<div class="hero"><div class="wrap intro">
+<div class="bio">
+<div class="eyebrow">{{ site.affiliation }}</div>
+<h1>{{ site.title }}<span>.</span></h1>
+<p>{{ site.position }} <span class="dot">·</span> School of Computer Science and Technology</p>
+<div class="contact">
+<a href="{{ site.google_scholar | escape }}">Google Scholar <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+<a href="{{ site.github_link }}">GitHub <svg class="arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+<span>{{ site.email }}</span>
+</div>
+</div>
+<figure><img src="{{ site.avatar }}" alt="{{ site.title }} on the Brooklyn Bridge" fetchpriority="high"></figure>
+</div></div>
+<main class="wrap">
+{{ content }}
+</main>
+<footer><div class="wrap"><a href="#top">Back to top</a>© {{ site.title }} · {{ site.affiliation }}
+<div id="visitors"><script async id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=lUcYJc_rui_NVEd8WiXfShkfcUmBOkkduUXF_U3-ZiU&amp;cl=34495e&amp;w=a"></script></div>
+</div></footer>
+</body>
+</html>

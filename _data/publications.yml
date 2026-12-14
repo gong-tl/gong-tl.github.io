@@ -1,0 +1,274 @@
+main:
+
+
+  - title: "Accurate spatial quantification in computational pathology with multiple instance learning"
+    authors: Zeyu Gao, Anyu Mao, Yuxin Dong, Hannah Clayton, Jialun Wu, Jiashuai Liu, Chunbao Wang, Kai He, <strong>Tieliang Gong*</strong>, <strong>Chen Li*</strong>, <strong>Mireia Chrispin-Ortuzar*</strong>
+    conference_short: Nature Cancer
+    conference: Nature Cancer, 2026.
+    pdf: https://www.nature.com/articles/s43018-025-01060-8
+    code: https://github.com/ZeyuGaoAi/SMMILe
+    bibtex: 
+    image: ./assets/img/Nature25.png
+    notes:   
+
+
+  - title: "Towards the generalization of multi-view learning: An information-theoretical analysis"
+    authors: Wen Wen, <strong>Tieliang Gong*</strong>, Yuxin Dong, Shujian Yu, Bo Dong 
+    conference_short: IF 
+    conference: Information Fusion, 2026.
+    pdf: https://www.sciencedirect.com/science/article/pii/S1566253525008383
+    code: 
+    bibtex: 
+    image: ./assets/img/IF26.png
+    notes: 
+
+
+  - title: "Recovering Coherent Affective Patterns: Addressing Modality Missing in Multimodal Sentiment Analysis"
+    authors: Huiting Huang, <strong>Tieliang Gong*</strong>, Kai He, Wen Wen, Weizhan Zhang, Mengling Feng
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence, 2026.
+    pdf: 
+    code: https://github.com/Taylor-HHT/RECAP-MSA
+    bibtex: 
+    image: ./assets/img/AAAI26_recover.png
+    notes: 
+
+  - title: "Beyond Sharpness: A Flatness Decomposition Framework for Efficient Continual Learning"
+    authors: Yanan Chen, <strong>Tieliang Gong*</strong>, Yunjiao Zhang, Wen Wen
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence, 2026.
+    pdf: 
+    code: 
+    bibtex: 
+    image: ./assets/img/AAAI26_beyond.png
+    notes: 
+
+
+  - title: "How Does Distribution Matching Help Domain Generalization: An Information-Theoretic Analysis"
+    authors: Yuxin Dong, <strong>Tieliang Gong*</strong>, Hong Chen, Shuangyong Song, Weizhan Zhang, Chen Li
+    conference_short: IEEE TIT
+    conference: IEEE Transactions on Information Theory, 2025.
+    pdf: https://ieeexplore.ieee.org/abstract/document/10844895
+    code: 
+    bibtex: 
+    image: ./assets/img/TIT25.png
+    notes: 
+
+
+  - title: "Exactly Tight Information-theoretic Generalization Bounds via Binary Jensen-Shannon Divergence"
+    authors: Yuxin Dong, Haoran Guo, <strong>Tieliang Gong*</strong>, Wen Wen, Chen Li
+    conference_short: ICML 
+    conference: International Conference on Machine Learning, 2025.
+    pdf: https://openreview.net/pdf?id=qfgtBeBLsD
+    code: 
+    bibtex: 
+    image: ./assets/img/ICML25_bjsd.png
+    notes: 
+
+  - title: "InfoSAM: Fine-Tuning the Segment Anything Model from an Information-Theoretic Perspective"
+    authors: Yuanhong Zhang, Muyao Yuan, Weizhan Zhang, Tieliang Gong, Wen Wen, Jiangyong Ying, Weijie Shi 
+    conference_short: ICML 
+    conference: International Conference on Machine Learning, 2025.
+    pdf: https://openreview.net/pdf?id=VpBBw1bL47
+    page: https://muyaoyuan.github.io/InfoSAM_Page/
+    bibtex: 
+    image: ./assets/img/ICML25_Info.png
+    notes: 
+
+
+  - title: "Towards Generalization Bounds of GCNs for Adversarially Robust Node Classification"
+    authors: Wen Wen, Han Li, Tieliang Gong, Hong Chen 
+    conference_short: ICLR 
+    conference: International Conference on Learning Representations, 2025.
+    pdf: https://openreview.net/forum?id=cp3aW7C5tD
+    code: 
+    bibtex: 
+    image: ./assets/img/ICLR25.png
+    notes: 
+
+  - title: "Leveraging differentiable NAS and abstract genetic algorithms for optimizing on-mobile VSR performance"
+    authors: Xuncheng Liu, Weizhan Zhang, Tieliang Gong, Caixia Yan, Rui Li 
+    conference_short: ML 
+    conference: Machine Learning, 2025.
+    pdf: https://link.springer.com/article/10.1007/s10994-025-06801-5
+    code: 
+    bibtex: 
+    image: ./assets/img/MLJ25.png
+    notes: 
+  
+  - title: "Rectified Diffusion Guidance for Conditional Generation"
+    authors: Mengfei Xia, Nan Xue, Yujun Shen, Ran Yi, Tieliang Gong, Yong-Jin Liu
+    conference_short: CVPR
+    conference: Computer Vision and Pattern Recognition, 2025.
+    pdf: https://openaccess.thecvf.com/content/CVPR2025/papers/Xia_Rectified_Diffusion_Guidance_for_Conditional_Generation_CVPR_2025_paper.pdf
+    code: https://github.com/thuxmf/recfg
+    bibtex: 
+    image: ./assets/img/cvpr25.png
+    notes: 
+
+  
+  - title: "Towards Generalization beyond Pointwise Learning: A Unified Information-theoretic Perspective"
+    authors: Yuxin Dong, <strong>Tieliang Gong*</strong>, Hong Chen, Mengxiang Li, Zhongjiang He, Shuangyong Song, Chen Li
+    conference_short: ICML
+    conference: International Conference on Machine Learning, 2024.
+    pdf: https://proceedings.mlr.press/v235/dong24a.html
+    code: 
+    bibtex: 
+    image: ./assets/img/ICML24.png
+    notes: 
+
+  - title: "Accelerating Non-Maximum Suppression: A Graph Theory Perspective"
+    authors: King-Siong Si, Lu Sun, Weizhan Zhang, Tieliang Gong, Jiahao Wang, Jiang Liu, Hao Sun
+    conference_short: NeurIPS
+    conference: Neural Information Processing Systems, 2024.
+    pdf: https://proceedings.neurips.cc/paper_files/paper/2024/file/dcc0ac74ac8b95dc1939804acce0317d-Paper-Conference.pdf
+    code: 
+    bibtex: 
+    image: ./assets/img/NeurIPS24_Compress.png
+    notes: 
+
+  - title: "OneActor: Consistent Subject Generation via Cluster-Conditioned Guidance"
+    authors: Jiahao Wang, Caixia Yan, Haonan Lin, Weizhan Zhang, Mengmeng Wang, Tieliang Gong, Guang Dai, Hao Sun
+    conference_short: NeurIPS
+    conference: Neural Information Processing Systems, 2024.
+    pdf: https://proceedings.neurips.cc/paper_files/paper/2024/file/26300457961c3e056ea61c9d3ebec2a4-Paper-Conference.pdf
+    code: 
+    bibtex: 
+    image: ./assets/img/NeurIPS24_oneActor.png
+    notes: 
+  
+  - title: "Rethinking Information-Theoretical Generalization: Loss entropy induced PAC Bounds"
+    authors: Yuxin Dong, <strong>Tieliang Gong*</strong>, Hong Chen, Chen Li 
+    conference_short: ICLR
+    conference: International Conference on Learning Representations, 2024.
+    pdf: https://openreview.net/pdf?id=GWSIo2MzuH
+    code: 
+    bibtex: 
+    image: ./assets/img/ICLR24_rethinking.png
+    notes: 
+
+  - title: "CoD-MIL: Chain-of-Diagnosis Prompting Multiple Instance Learning for Whole Slide Image Classification"
+    authors: Jiangbo Shi, Chen Li, Tieliang Gong, Chunbao Wang, <strong>Huazhu Fu*</strong> 
+    conference_short: IEEE TMI
+    conference: IEEE Transactions on Neural Networks and Learning Systems, 2024.
+    pdf: https://ieeexplore.ieee.org/abstract/document/10731873
+    code: 
+    bibtex: 
+    image: ./assets/img/TMI24_COD.png
+
+
+  - title: "ViLa-MIL: Dual-scale Vision-Language Multiple Instance Learning for Whole Slide Image Classification"
+    authors: Jiangbo Shi, Chen Li, Tieliang Gong, Yefeng Zheng, <strong>Huazhu Fu*</strong> 
+    conference_short: CVPR
+    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2024.
+    pdf: https://openaccess.thecvf.com/content/CVPR2024/html/Shi_ViLa-MIL_Dual-scale_Vision-Language_Multiple_Instance_Learning_for_Whole_Slide_Image_CVPR_2024_paper.html
+    code: 
+    bibtex: 
+    image: ./assets/img/CVPR24.png
+
+  - title: "Towards Sharper Generalization Bounds for Adversarial Contrastive Learning"
+    authors: Wen Wen, <strong>Han Li*</strong>, Tieliang Gong, Hong Chen 
+    conference_short: IJCAI
+    conference: International Joint Conference on Artificial Intelligence, 2024.
+    pdf: https://www.ijcai.org/proceedings/2024/574
+    image: ./assets/img/IJCAI24_GCL.png
+
+  - title: "Fine-grained Analysis of Stability and Generalization for Stochastic Bilevel Optimization"
+    authors: Xuelin Zhang, <strong>Hong Chen*</strong>, Bin Gu, Tieliang Gong, Feng Zheng 
+    conference_short: IJCAI
+    conference: International Joint Conference on Artificial Intelligence, 2024.
+    pdf: https://www.ijcai.org/proceedings/2024/609
+    image: ./assets/img/IJCAI24_SBO.png
+
+   
+  - title: "Markov Subsampling Based on Huber Criterion"
+    authors: <strong>Tieliang Gong*</strong>, Yuxin Dong, Hong Chen, Bo Dong, Chen Li 
+    conference_short: IEEE TNNLS
+    conference: IEEE Transactions on Neural Networks and Learning Systems, 2024.
+    pdf: https://ieeexplore.ieee.org/document/9830623
+    image: ./assets/img/TNNLS24_huber.png
+    
+
+  - title: "Optimal Randomized Approximations for Matrix-based Renyi's Entropy"
+    authors: Yuxin Dong,  <strong>Tieliang Gong*</strong>, Shujian Yu, Chen Li
+    conference_short: IEEE TIT
+    conference: IEEE Transactions on Information Theory, 2023.
+    pdf: https://ieeexplore.ieee.org/document/10077595
+    code: 
+    bibtex: 
+    image: ./assets/img/TIT23.png
+    notes: 
+
+  - title: "Computationally Efficient Approximations for Matrix-based Renyi's Entropy"
+    authors: <strong>Tieliang Gong*</strong>, Yuxin Dong, Shujian Yu, Bo Dong
+    conference_short: IEEE TSP
+    conference: IEEE Transactions on Signal Processing, 2023.
+    pdf: https://arxiv.org/pdf/2112.13720
+    code: 
+    bibtex: 
+    image: ./assets/img/TSP23.png
+    notes: 
+
+    
+  - title: "Tilted Sparse Additive Models"
+    authors: Yingjie Wang, Hong Chen, Weifeng Liu, Tieliang Gong, Youcheng Fu, Dacheng Tao
+    conference_short: ICML
+    conference: International Conference on Machine Learning, 2023.
+    pdf: https://proceedings.mlr.press/v202/wang23c/wang23c.pdf
+    code: 
+    bibtex: 
+    image: ./assets/img/ICML23_tiled.png
+    notes: 
+    
+  - title: "Robust and Fast Measure of Information via Low-rank Representation"
+    authors: Yuxin Dong, <strong>Tieliang Gong*</strong>, Shujian Yu, Hong Chen, Chen Li
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence, 2023.
+    pdf: https://dl.acm.org/doi/10.1609/aaai.v37i6.25906
+    code: https://github.com/Yuxin-Dong/LRMI
+    bibtex: 
+    image: ./assets/img/AAAI23_fast.png
+    notes: 
+
+  - title: "Understanding the Generalization Ability of Deep Learning Algorithms: A Kernelized Renyi's Entropy Perspective"
+    authors: Yuxin Dong, <strong>Tieliang Gong*</strong>, Hong Chen, Chen Li
+    conference_short: IJCAI
+    conference: International Joint Conference on Artificial Intelligence, 2023.
+    pdf: https://www.ijcai.org/proceedings/2023/0405.pdf
+    code: https://github.com/Yuxin-Dong/KRE
+    bibtex: 
+    image: ./assets/img/IJCAI23_understanding.png
+    notes: 
+
+  - title: "Dual Attention and Patient Similarity Network for Drug Recommendation"
+    authors: Jialun Wu, Yuxin Dong, Zeyu Gao, Tieliang Gong, Chen Li 
+    conference_short: BioInfo
+    conference: Bioinformatics, 2023.
+    pdf: https://academic.oup.com/bioinformatics/article/39/1/btad003/6972773
+    code: 
+    bibtex: 
+    image: ./assets/img/BioInfo23.png
+    notes: 
+
+  - title: "PRAM: An End-to-end Prototype-based Representation Alignment Model for Zero-resource Cross-lingual Named Entity Recognition"
+    authors: Yucheng Huang, Wenqiang Liu, Xianli Zhang, Jun Lang, Tieliang Gong, Chen Li
+    conference_short: ACL
+    conference: Annual Meeting of the Association for Computational Linguistics, 2023.
+    pdf: https://aclanthology.org/2023.findings-acl.201/
+    code: 
+    bibtex: 
+    image: ./assets/img/ACL23.png
+    notes: 
+
+
+
+  #- title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
+  #authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
+    #conference_short: CVPR
+    #conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
+    #pdf: https://arxiv.org/pdf/2002.10211.pdf
+    #code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
+    #page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
+    #notes: Oral Presentation
+    #image: ./assets/img/teaser_example.png

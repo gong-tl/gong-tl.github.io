@@ -1,0 +1,12 @@
+title: Tieliang Gong
+position: Associate Professor
+affiliation: Xi'an Jiaotong University
+email: adidasgtl (at) gmail.com
+google_scholar: "https://scholar.google.com/citations?user=yhsnUnMAAAAJ&hl=zh-CN"
+github_link: https://github.com/gong-tl
+avatar: ./assets/img/GTL_NY.jpeg
+favicon: ./assets/img/G_sign.png
+url: https://gong-tl.github.io
+baseurl: ""
+description: "Tieliang Gong, Associate Professor at Xi'an Jiaotong University. Statistical learning theory, information theory, continual learning and computational pathology."
+exclude: [Gemfile, Gemfile.lock, README.md, README_zh_Hans.md, README_zh_Hant.md, README_de.md, LICENSE, html_source_file/, GUIDE.md, assets/css/style.scss, assets/css/style-no-dark-mode.scss]
